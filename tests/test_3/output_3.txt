@@ -1,0 +1,7 @@
+96a
+
+=== COMPRESSION REPORT ===
+Input File:       stdin (96 chars)
+Output File:      stdout (3 chars)
+Space Saved:      93 chars (96.88%)
+Status:           SUCCESS

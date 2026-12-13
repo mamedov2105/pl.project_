@@ -1,0 +1,8 @@
+Original size: 1 bytes
+Compressed size: 16 bytes
+Ratio: 16,000
+Space saved: -1500,00%
+Time: 1,19 ms
+Lossless: YES
+Decompressed text:
+A

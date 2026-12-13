@@ -1,0 +1,8 @@
+Name	Age	City
+Anna	21	Bishkek
+
+
+Oleg	25	Osh
+
+		indented line
+   spaces

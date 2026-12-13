@@ -1,0 +1,5 @@
+=== COMPRESSION REPORT ===
+Input File:       input_10.txt (104 chars)
+Output File:      compressed_10.txt (225 chars)
+Space Saved:      -121 chars (-116.35%)
+Status:           WARNING - compression made the file bigger

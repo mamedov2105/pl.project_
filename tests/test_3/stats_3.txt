@@ -1,0 +1,5 @@
+=== COMPRESSION REPORT ===
+Input File:       input_3.txt (96 chars)
+Output File:      compressed_3.txt (3 chars)
+Space Saved:      93 chars (96.88%)
+Status:           SUCCESS

@@ -1,0 +1,7 @@
+1q1\81$1Z1k1!1\21p1L1#1x1\91@1m1W1\41&1v1B1\71^1n1R1\11*1t1Y1\61(1c1J1\31)1h1D1\51_1f1G1\01+1s1A1-1e1U1=1o1I1[1a1P1]1{1l1K1}1z1X1;1c1V1:1b1N1,1m1Q1.1w1E1/1r1T1?1y1u1\81$1Z1k1!1\21p1L1#1x1\91@1m1W1\41&1v1B1\71^1n1R1\11*1t1Y1\6
+
+=== COMPRESSION REPORT ===
+Input File:       stdin (104 chars)
+Output File:      stdout (225 chars)
+Space Saved:      -121 chars (-116.35%)
+Status:           WARNING - compression made the file bigger

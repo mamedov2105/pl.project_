@@ -1,0 +1,7 @@
+
+
+=== COMPRESSION REPORT ===
+Input File:       stdin (0 chars)
+Output File:      stdout (0 chars)
+Space Saved:      0 chars (0.00%)
+Status:           SUCCESS

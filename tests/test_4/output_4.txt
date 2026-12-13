@@ -1,0 +1,7 @@
+1H1e2l1o1,1 1w1o1r1l1d1!1 1T1h1i1s1 1i1s1 1a1 1s1h1o1r1t1 1t1e1s1t1 1o1f1 1t1h1e1 1c1o1m1p1r1e2s1o1r1.
+
+=== COMPRESSION REPORT ===
+Input File:       stdin (53 chars)
+Output File:      stdout (102 chars)
+Space Saved:      -49 chars (-92.45%)
+Status:           WARNING - compression made the file bigger
